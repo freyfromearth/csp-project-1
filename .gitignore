@@ -1,0 +1,8 @@
+.venv/
+*.o
+partition_bench
+results/plots/*.png
+results/raw/*.csv
+.DS_Store
+Thumbs.db
+.vscode/
